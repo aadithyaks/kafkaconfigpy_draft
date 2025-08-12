@@ -1,0 +1,892 @@
+{
+  "extraction_info": {
+    "timestamp": "2024-12-31T12:00:00.123456",
+    "kafka_cluster": "demo-kafka-cluster:9092",
+    "total_topics": 5,
+    "topics_configured": 5,
+    "status": "success",
+    "note": "This is sample data generated for demonstration purposes"
+  },
+  "topics": {
+    "audit-logs": {
+      "configuration": {
+        "cleanup.policy": {
+          "value": "delete",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "compression.type": {
+          "value": "gzip",
+          "is_default": false,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DYNAMIC_TOPIC_CONFIG"
+        },
+        "delete.retention.ms": {
+          "value": "86400000",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "file.delete.delay.ms": {
+          "value": "60000",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "flush.messages": {
+          "value": "9223372036854775807",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "flush.ms": {
+          "value": "9223372036854775807",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "follower.replication.throttled.replicas": {
+          "value": "",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "index.interval.bytes": {
+          "value": "4096",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "leader.replication.throttled.replicas": {
+          "value": "",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "max.message.bytes": {
+          "value": "1048588",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "message.format.version": {
+          "value": "3.0-IV1",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "message.timestamp.difference.max.ms": {
+          "value": "9223372036854775807",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "message.timestamp.type": {
+          "value": "CreateTime",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "min.cleanable.dirty.ratio": {
+          "value": "0.5",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "min.compaction.lag.ms": {
+          "value": "0",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "min.insync.replicas": {
+          "value": "1",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "preallocate": {
+          "value": "false",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "retention.bytes": {
+          "value": "-1",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "retention.ms": {
+          "value": "31536000000",
+          "is_default": false,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "segment.bytes": {
+          "value": "1073741824",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "segment.index.bytes": {
+          "value": "10485760",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "segment.jitter.ms": {
+          "value": "0",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "segment.ms": {
+          "value": "604800000",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "unclean.leader.election.enable": {
+          "value": "false",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        }
+      },
+      "metadata": {
+        "partition_count": 1,
+        "partitions": [0]
+      }
+    },
+    "inventory-updates": {
+      "configuration": {
+        "cleanup.policy": {
+          "value": "delete",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "compression.type": {
+          "value": "producer",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "delete.retention.ms": {
+          "value": "86400000",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "file.delete.delay.ms": {
+          "value": "60000",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "flush.messages": {
+          "value": "9223372036854775807",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "flush.ms": {
+          "value": "9223372036854775807",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "follower.replication.throttled.replicas": {
+          "value": "",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "index.interval.bytes": {
+          "value": "4096",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "leader.replication.throttled.replicas": {
+          "value": "",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "max.message.bytes": {
+          "value": "1048588",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "message.format.version": {
+          "value": "3.0-IV1",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "message.timestamp.difference.max.ms": {
+          "value": "9223372036854775807",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "message.timestamp.type": {
+          "value": "CreateTime",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "min.cleanable.dirty.ratio": {
+          "value": "0.5",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "min.compaction.lag.ms": {
+          "value": "0",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "min.insync.replicas": {
+          "value": "1",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "preallocate": {
+          "value": "false",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "retention.bytes": {
+          "value": "-1",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "retention.ms": {
+          "value": "604800000",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "segment.bytes": {
+          "value": "1073741824",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "segment.index.bytes": {
+          "value": "10485760",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "segment.jitter.ms": {
+          "value": "0",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "segment.ms": {
+          "value": "604800000",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "unclean.leader.election.enable": {
+          "value": "false",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        }
+      },
+      "metadata": {
+        "partition_count": 4,
+        "partitions": [0, 1, 2, 3]
+      }
+    },
+    "order-processing": {
+      "configuration": {
+        "cleanup.policy": {
+          "value": "delete",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "compression.type": {
+          "value": "producer",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "delete.retention.ms": {
+          "value": "86400000",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "file.delete.delay.ms": {
+          "value": "60000",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "flush.messages": {
+          "value": "9223372036854775807",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "flush.ms": {
+          "value": "9223372036854775807",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "follower.replication.throttled.replicas": {
+          "value": "",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "index.interval.bytes": {
+          "value": "4096",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "leader.replication.throttled.replicas": {
+          "value": "",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "max.message.bytes": {
+          "value": "1048588",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "message.format.version": {
+          "value": "3.0-IV1",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "message.timestamp.difference.max.ms": {
+          "value": "9223372036854775807",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "message.timestamp.type": {
+          "value": "CreateTime",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "min.cleanable.dirty.ratio": {
+          "value": "0.5",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "min.compaction.lag.ms": {
+          "value": "0",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "min.insync.replicas": {
+          "value": "1",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "preallocate": {
+          "value": "false",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "retention.bytes": {
+          "value": "-1",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "retention.ms": {
+          "value": "604800000",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "segment.bytes": {
+          "value": "1073741824",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "segment.index.bytes": {
+          "value": "10485760",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "segment.jitter.ms": {
+          "value": "0",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "segment.ms": {
+          "value": "604800000",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "unclean.leader.election.enable": {
+          "value": "false",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        }
+      },
+      "metadata": {
+        "partition_count": 3,
+        "partitions": [0, 1, 2]
+      }
+    },
+    "payment-transactions": {
+      "configuration": {
+        "cleanup.policy": {
+          "value": "compact",
+          "is_default": false,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DYNAMIC_TOPIC_CONFIG"
+        },
+        "compression.type": {
+          "value": "producer",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "delete.retention.ms": {
+          "value": "86400000",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "file.delete.delay.ms": {
+          "value": "60000",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "flush.messages": {
+          "value": "9223372036854775807",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "flush.ms": {
+          "value": "9223372036854775807",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "follower.replication.throttled.replicas": {
+          "value": "",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "index.interval.bytes": {
+          "value": "4096",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "leader.replication.throttled.replicas": {
+          "value": "",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "max.message.bytes": {
+          "value": "1048588",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "message.format.version": {
+          "value": "3.0-IV1",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "message.timestamp.difference.max.ms": {
+          "value": "9223372036854775807",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "message.timestamp.type": {
+          "value": "CreateTime",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "min.cleanable.dirty.ratio": {
+          "value": "0.5",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "min.compaction.lag.ms": {
+          "value": "0",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "min.insync.replicas": {
+          "value": "2",
+          "is_default": false,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "preallocate": {
+          "value": "false",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "retention.bytes": {
+          "value": "-1",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "retention.ms": {
+          "value": "604800000",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "segment.bytes": {
+          "value": "1073741824",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "segment.index.bytes": {
+          "value": "10485760",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "segment.jitter.ms": {
+          "value": "0",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "segment.ms": {
+          "value": "604800000",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "unclean.leader.election.enable": {
+          "value": "false",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        }
+      },
+      "metadata": {
+        "partition_count": 12,
+        "partitions": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+      }
+    },
+    "user-events": {
+      "configuration": {
+        "cleanup.policy": {
+          "value": "delete",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "compression.type": {
+          "value": "producer",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "delete.retention.ms": {
+          "value": "86400000",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "file.delete.delay.ms": {
+          "value": "60000",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "flush.messages": {
+          "value": "9223372036854775807",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "flush.ms": {
+          "value": "9223372036854775807",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "follower.replication.throttled.replicas": {
+          "value": "",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "index.interval.bytes": {
+          "value": "4096",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "leader.replication.throttled.replicas": {
+          "value": "",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "max.message.bytes": {
+          "value": "1048588",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "message.format.version": {
+          "value": "3.0-IV1",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "message.timestamp.difference.max.ms": {
+          "value": "9223372036854775807",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "message.timestamp.type": {
+          "value": "CreateTime",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "min.cleanable.dirty.ratio": {
+          "value": "0.5",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "min.compaction.lag.ms": {
+          "value": "0",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "min.insync.replicas": {
+          "value": "1",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "preallocate": {
+          "value": "false",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "retention.bytes": {
+          "value": "-1",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "retention.ms": {
+          "value": "2592000000",
+          "is_default": false,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DYNAMIC_TOPIC_CONFIG"
+        },
+        "segment.bytes": {
+          "value": "1073741824",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "segment.index.bytes": {
+          "value": "10485760",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "segment.jitter.ms": {
+          "value": "0",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "segment.ms": {
+          "value": "604800000",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        },
+        "unclean.leader.election.enable": {
+          "value": "false",
+          "is_default": true,
+          "is_read_only": false,
+          "is_sensitive": false,
+          "source": "DEFAULT_CONFIG"
+        }
+      },
+      "metadata": {
+        "partition_count": 6,
+        "partitions": [0, 1, 2, 3, 4, 5]
+      }
+    }
+  }
+} 
